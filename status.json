@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-02 20:01",
+  "generated_at": "2026-12-03 20:01",
   "inventory": {
-    "small": 115522,
-    "big": 24503,
-    "date": "2026-12-04"
+    "small": 113029,
+    "big": 23951,
+    "date": "2026-12-05"
   },
   "cdm": {
     "ran_today": true,
-    "target_date": "20261202",
+    "target_date": "20261203",
     "pdf_ready": true,
     "invoice_ready": true,
     "files": [
-      {
-        "date": "20261201",
-        "has_pdf": true,
-        "has_xlsx": true,
-        "folder": "C:\\CDM\\錢大媽發票及執貨表_20261201"
-      },
       {
         "date": "20261202",
         "has_pdf": true,
         "has_xlsx": true,
         "folder": "C:\\CDM\\錢大媽發票及執貨表_20261202"
+      },
+      {
+        "date": "20261203",
+        "has_pdf": true,
+        "has_xlsx": true,
+        "folder": "C:\\CDM\\錢大媽發票及執貨表_20261203"
       }
     ],
     "invoice_count": 31
@@ -29,27 +29,29 @@
   "orders": {
     "today_count": 1,
     "today_files": [
-      "(祐興粉麵廠有限公司)訂單20261202.XLS"
+      "(祐興粉麵廠有限公司)訂單20261203.XLS"
     ],
     "pending_count": 0
   },
   "flow1_sync": {
     "folder": "12 Dec 2026",
-    "files": 3,
+    "files": 4,
     "missing": [
       "inv_01-12-2026.xlsx ／ Claw 副本",
       "inv_01-12-2026.xlsx ／ 工作區副本",
       "inv_02-12-2026.xlsx ／ Claw 副本",
       "inv_02-12-2026.xlsx ／ 工作區副本",
       "inv_03-12-2026.xlsx ／ Claw 副本",
-      "inv_03-12-2026.xlsx ／ 工作區副本"
+      "inv_03-12-2026.xlsx ／ 工作區副本",
+      "inv_04-12-2026.xlsx ／ Claw 副本",
+      "inv_04-12-2026.xlsx ／ 工作區副本"
     ],
     "mismatch": [],
     "ok": false,
     "checked_at": "20:01"
   },
   "cdm_workflow": {
-    "target_date": "2026-12-04",
+    "target_date": "2026-12-05",
     "month_folder": "12 Dec 2026",
     "steps": [
       {
@@ -63,11 +65,11 @@
         "path": "OneDrive\\CDM\\訂單\\",
         "full": "C:\\CDM\\訂單",
         "status": "ok",
-        "detail": "本月揾到 4 個 .XLS",
+        "detail": "本月揾到 5 個 .XLS",
         "files": [
-          "(祐興粉麵廠有限公司)訂單20261202.XLS",
           "(祐興粉麵廠有限公司)訂單20261203.XLS",
-          "(祐興粉麵廠有限公司)訂單20261204.XLS"
+          "(祐興粉麵廠有限公司)訂單20261204.XLS",
+          "(祐興粉麵廠有限公司)訂單20261205.XLS"
         ]
       },
       {
@@ -93,13 +95,13 @@
         "script": "gen_delivery.py",
         "artifact": "錢大媽發票及執貨表_{YYYYMMDD}\\delivery_{YYYYMMDD}_wb.xlsx + .pdf",
         "path": "OneDrive\\CDM\\錢大媽發票及執貨表_{YYYYMMDD}\\",
-        "full": "C:\\CDM\\錢大媽發票及執貨表_20261204",
+        "full": "C:\\CDM\\錢大媽發票及執貨表_20261205",
         "status": "ok",
-        "detail": "目標日 2026-12-04：輸出 4 個檔",
+        "detail": "目標日 2026-12-05：輸出 4 個檔",
         "files": [
-          "delivery_20261204_wb.pdf",
-          "delivery_20261204_wb.xlsx",
-          "invoice_20261204_wb.pdf"
+          "delivery_20261205_wb.pdf",
+          "delivery_20261205_wb.xlsx",
+          "invoice_20261205_wb.pdf"
         ]
       },
       {
@@ -113,11 +115,11 @@
         "path": "OneDrive\\CDM\\CDM 發票對數\\CDM 發票\\{月文件夹}\\",
         "full": "C:\\CDM\\CDM 發票對數\\CDM 發票\\12 Dec 2026",
         "status": "pending",
-        "detail": "本月 3 張（最新 inv_03-12-2026.xlsx）｜目標 2026-12-04：未出",
+        "detail": "本月 4 張（最新 inv_04-12-2026.xlsx）｜目標 2026-12-05：未出",
         "files": [
-          "inv_01-12-2026.xlsx",
           "inv_02-12-2026.xlsx",
-          "inv_03-12-2026.xlsx"
+          "inv_03-12-2026.xlsx",
+          "inv_04-12-2026.xlsx"
         ]
       },
       {
@@ -131,7 +133,7 @@
         "path": "WorkBuddy\\Claw\\cdm\\ + WorkBuddy\\{工作區}\\cdm\\",
         "full": "C:\\Users\\benso\\WorkBuddy\\Claw\\cdm ／ C:\\Users\\benso\\WorkBuddy\\2026-09-21-11-40-31\\cdm",
         "status": "pending",
-        "detail": "12 Dec 2026 / 3 檔 / 缺 6 / 唔一致 0（20:01 檢查）",
+        "detail": "12 Dec 2026 / 4 檔 / 缺 8 / 唔一致 0（20:01 檢查）",
         "files": []
       },
       {
@@ -188,11 +190,11 @@
         "no": 1,
         "stage": "① 訂單入庫",
         "kind": "輸入",
-        "name": "(祐興粉麵廠有限公司)訂單20261204.XLS",
+        "name": "(祐興粉麵廠有限公司)訂單20261205.XLS",
         "where": "OneDrive\\CDM\\訂單\\",
         "full": "C:\\CDM\\訂單",
         "status": "ok",
-        "note": "已入庫：(祐興粉麵廠有限公司)訂單20261204.XLS",
+        "note": "已入庫：(祐興粉麵廠有限公司)訂單20261205.XLS",
         "copies": [],
         "script": "（人類：Yahoo 下載）"
       },
@@ -200,7 +202,7 @@
         "no": 2,
         "stage": "② 落單去重",
         "kind": "輸出",
-        "name": "delivery_20261204.xlsx — delivery_20261204.pdf",
+        "name": "delivery_20261205.xlsx — delivery_20261205.pdf",
         "where": "OneDrive\\CDM\\Archive\\",
         "full": "C:\\CDM\\Archive",
         "status": "pending",
@@ -224,9 +226,9 @@
         "no": 3,
         "stage": "③ 19:40 主流程",
         "kind": "輸出",
-        "name": "delivery_20261204_wb.xlsx",
-        "where": "OneDrive\\CDM\\錢大媽發票及執貨表_20261204\\",
-        "full": "C:\\CDM\\錢大媽發票及執貨表_20261204",
+        "name": "delivery_20261205_wb.xlsx",
+        "where": "OneDrive\\CDM\\錢大媽發票及執貨表_20261205\\",
+        "full": "C:\\CDM\\錢大媽發票及執貨表_20261205",
         "status": "ok",
         "note": "已出",
         "copies": [],
@@ -236,9 +238,9 @@
         "no": 3,
         "stage": "③ 19:40 主流程",
         "kind": "輸出",
-        "name": "delivery_20261204_wb.pdf",
-        "where": "OneDrive\\CDM\\錢大媽發票及執貨表_20261204\\",
-        "full": "C:\\CDM\\錢大媽發票及執貨表_20261204",
+        "name": "delivery_20261205_wb.pdf",
+        "where": "OneDrive\\CDM\\錢大媽發票及執貨表_20261205\\",
+        "full": "C:\\CDM\\錢大媽發票及執貨表_20261205",
         "status": "ok",
         "note": "已出",
         "copies": [],
@@ -248,11 +250,11 @@
         "no": 3,
         "stage": "③ 19:40 主流程",
         "kind": "輸出",
-        "name": "invoice_20261204_wb.xls",
-        "where": "OneDrive\\CDM\\錢大媽發票及執貨表_20261204\\",
-        "full": "C:\\CDM\\錢大媽發票及執貨表_20261204",
+        "name": "invoice_20261205_wb.xls",
+        "where": "OneDrive\\CDM\\錢大媽發票及執貨表_20261205\\",
+        "full": "C:\\CDM\\錢大媽發票及執貨表_20261205",
         "status": "pending",
-        "note": "target = 今日 + 2（2026-12-04），要等 12/04 嗰晚 19:40 先出",
+        "note": "target = 今日 + 2（2026-12-05），要等 12/05 嗰晚 19:40 先出",
         "copies": [],
         "script": "gen_delivery.py"
       },
@@ -260,9 +262,9 @@
         "no": 3,
         "stage": "③ 19:40 主流程",
         "kind": "輸出",
-        "name": "invoice_20261204_wb.pdf",
-        "where": "OneDrive\\CDM\\錢大媽發票及執貨表_20261204\\",
-        "full": "C:\\CDM\\錢大媽發票及執貨表_20261204",
+        "name": "invoice_20261205_wb.pdf",
+        "where": "OneDrive\\CDM\\錢大媽發票及執貨表_20261205\\",
+        "full": "C:\\CDM\\錢大媽發票及執貨表_20261205",
         "status": "ok",
         "note": "已出",
         "copies": [],
@@ -272,11 +274,11 @@
         "no": 4,
         "stage": "④ 21:00 Flow1",
         "kind": "輸出",
-        "name": "inv_04-12-2026.xlsx",
+        "name": "inv_05-12-2026.xlsx",
         "where": "OneDrive\\CDM\\CDM 發票對數\\CDM 發票\\12 Dec 2026\\",
         "full": "C:\\CDM\\CDM 發票對數\\CDM 發票\\12 Dec 2026",
         "status": "pending",
-        "note": "本月 3 張",
+        "note": "本月 4 張",
         "copies": [
           {
             "where": "WorkBuddy\\Claw\\cdm\\…\\12 Dec 2026\\",
@@ -317,7 +319,7 @@
         "no": 6,
         "stage": "⑥ Flow2 合併發票",
         "kind": "輸出",
-        "name": "Inv_ 01-04 Dec 2026.xlsx",
+        "name": "Inv_ 01-05 Dec 2026.xlsx",
         "where": "OneDrive\\CDM\\CDM 發票對數\\CDM 發票\\12 Dec 2026\\",
         "full": "C:\\CDM\\CDM 發票對數\\CDM 發票\\12 Dec 2026",
         "status": "manual",
@@ -332,13 +334,13 @@
             "full": "C:\\Users\\benso\\WorkBuddy\\2026-09-21-11-40-31\\cdm"
           }
         ],
-        "script": "gen_flow23_segment.py --month 2026-12 --segment 01-04"
+        "script": "gen_flow23_segment.py --month 2026-12 --segment 01-05"
       },
       {
         "no": 7,
         "stage": "⑦ Flow3 金額對數",
         "kind": "輸出",
-        "name": "CDM 金額對數(01-04 Dec 2026).xlsx",
+        "name": "CDM 金額對數(01-05 Dec 2026).xlsx",
         "where": "OneDrive\\CDM\\CDM 發票對數\\CDM 發票\\12 Dec 2026\\",
         "full": "C:\\CDM\\CDM 發票對數\\CDM 發票\\12 Dec 2026",
         "status": "manual",
@@ -383,7 +385,7 @@
         "no": 4,
         "stage": "④ 21:00 Flow1",
         "kind": "日志",
-        "name": "_logs\\flow1_20261202.log",
+        "name": "_logs\\flow1_20261203.log",
         "where": "OneDrive\\CDM\\_logs\\",
         "full": "C:\\CDM\\_logs",
         "status": "ok",
@@ -453,7 +455,7 @@
       }
     ],
     "total": 20,
-    "target_date": "2026-12-04",
+    "target_date": "2026-12-05",
     "month_folder": "12 Dec 2026"
   },
   "last_backup": "2026-10-02"
