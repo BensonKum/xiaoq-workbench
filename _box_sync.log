@@ -481,3 +481,11 @@ and the repository exists.
 [2026-12-04 20:00:39] ✅ 已自動同步 發票對數 HANDOFF.md §12.5 倉存表（2026-12-06）
 [2026-12-04 20:00:42] 偵測到 1 個未 push 嘅 status.json commit，嘗試補 push...
 [2026-12-04 20:00:46] ✅ 已 push 去 main（GitHub Pages 自動重建，手機約 20s 後見到更新）
+[2026-12-05 20:02:01] 偵測到 xlsx 變動（47999e1715fac31b614aa5ec96468b51 -> e5c60416f1ea55efe03d34347ab6e9d9），跑 update_status.py ...
+[2026-12-05 20:02:03] ✅ update_status.py 完成
+[2026-12-05 20:02:03] ✅ 已 commit 新倉存數值
+[2026-12-05 20:02:05] ✅ 已自動同步 HandOff.md §7 倉存快照（2026-12-07）｜C:\Users\benso\WorkBuddy\2026-09-21-11-40-31
+[2026-12-05 20:02:06] ✅ 已自動同步 HandOff.md §7 倉存快照（2026-12-07）｜C:\CDM
+[2026-12-05 20:02:06] ✅ 已自動同步 發票對數 HANDOFF.md §12.5 倉存表（2026-12-07）
+[2026-12-05 20:02:10] 偵測到 1 個未 push 嘅 status.json commit，嘗試補 push...
+[2026-12-05 20:02:14] ✅ 已 push 去 main（GitHub Pages 自動重建，手機約 20s 後見到更新）
