@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15 03:00",
+  "generated_at": "2026-12-15 20:02",
   "inventory": {
-    "small": 84617,
-    "big": 17751,
-    "date": "2026-12-16"
+    "small": 82047,
+    "big": 17172,
+    "date": "2026-12-17"
   },
   "cdm": {
     "ran_today": true,
@@ -70,7 +70,7 @@
     ],
     "mismatch": [],
     "ok": false,
-    "checked_at": "03:00"
+    "checked_at": "20:02"
   },
   "cdm_workflow": {
     "target_date": "2026-12-17",
@@ -87,11 +87,11 @@
         "path": "OneDrive\\CDM\\訂單\\",
         "full": "C:\\CDM\\訂單",
         "status": "ok",
-        "detail": "本月揾到 16 個 .XLS",
+        "detail": "本月揾到 17 個 .XLS",
         "files": [
-          "(祐興粉麵廠有限公司)訂單20261214.XLS",
           "(祐興粉麵廠有限公司)訂單20261215.XLS",
-          "(祐興粉麵廠有限公司)訂單20261216.XLS"
+          "(祐興粉麵廠有限公司)訂單20261216.XLS",
+          "(祐興粉麵廠有限公司)訂單20261217.XLS"
         ]
       },
       {
@@ -118,9 +118,13 @@
         "artifact": "錢大媽發票及執貨表_{YYYYMMDD}\\delivery_{YYYYMMDD}_wb.xlsx + .pdf",
         "path": "OneDrive\\CDM\\錢大媽發票及執貨表_{YYYYMMDD}\\",
         "full": "C:\\CDM\\錢大媽發票及執貨表_20261217",
-        "status": "pending",
-        "detail": "目標日 2026-12-17：執貨表還未到（要等 target 日 -2 嗰晚 19:40 先出）",
-        "files": []
+        "status": "ok",
+        "detail": "目標日 2026-12-17：輸出 4 個檔",
+        "files": [
+          "delivery_20261217_wb.pdf",
+          "delivery_20261217_wb.xlsx",
+          "invoice_20261217_wb.pdf"
+        ]
       },
       {
         "id": "w04",
@@ -151,7 +155,7 @@
         "path": "WorkBuddy\\Claw\\cdm\\ + WorkBuddy\\{工作區}\\cdm\\",
         "full": "C:\\Users\\benso\\WorkBuddy\\Claw\\cdm ／ C:\\Users\\benso\\WorkBuddy\\2026-09-21-11-40-31\\cdm",
         "status": "pending",
-        "detail": "12 Dec 2026 / 15 檔 / 缺 30 / 唔一致 0（03:00 檢查）",
+        "detail": "12 Dec 2026 / 15 檔 / 缺 30 / 唔一致 0（20:02 檢查）",
         "files": []
       },
       {
@@ -206,9 +210,9 @@
       }
     ],
     "total": 8,
-    "done": 3,
-    "pending": 4,
-    "ok": 3
+    "done": 4,
+    "pending": 3,
+    "ok": 4
   },
   "cdm_archive": {
     "items": [
@@ -219,8 +223,8 @@
         "name": "(祐興粉麵廠有限公司)訂單20261217.XLS",
         "where": "OneDrive\\CDM\\訂單\\",
         "full": "C:\\CDM\\訂單",
-        "status": "pending",
-        "note": "目標日 2026-12-17 嘅 .XLS 仲未 download 落嚟（Yahoo 約 19:00）",
+        "status": "ok",
+        "note": "已入庫：(祐興粉麵廠有限公司)訂單20261217.XLS",
         "copies": [],
         "script": "（人類：Yahoo 下載）"
       },
@@ -255,8 +259,8 @@
         "name": "delivery_20261217_wb.xlsx",
         "where": "OneDrive\\CDM\\錢大媽發票及執貨表_20261217\\",
         "full": "C:\\CDM\\錢大媽發票及執貨表_20261217",
-        "status": "pending",
-        "note": "target = 今日 + 2（2026-12-17），要等 12/17 嗰晚 19:40 先出",
+        "status": "ok",
+        "note": "已出",
         "copies": [],
         "script": "gen_delivery.py"
       },
@@ -267,8 +271,8 @@
         "name": "delivery_20261217_wb.pdf",
         "where": "OneDrive\\CDM\\錢大媽發票及執貨表_20261217\\",
         "full": "C:\\CDM\\錢大媽發票及執貨表_20261217",
-        "status": "pending",
-        "note": "target = 今日 + 2（2026-12-17），要等 12/17 嗰晚 19:40 先出",
+        "status": "ok",
+        "note": "已出",
         "copies": [],
         "script": "gen_delivery.py"
       },
@@ -291,8 +295,8 @@
         "name": "invoice_20261217_wb.pdf",
         "where": "OneDrive\\CDM\\錢大媽發票及執貨表_20261217\\",
         "full": "C:\\CDM\\錢大媽發票及執貨表_20261217",
-        "status": "pending",
-        "note": "target = 今日 + 2（2026-12-17），要等 12/17 嗰晚 19:40 先出",
+        "status": "ok",
+        "note": "已出",
         "copies": [],
         "script": "gen_delivery.py"
       },
