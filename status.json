@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15 20:02",
+  "generated_at": "2026-12-15 22:01",
   "inventory": {
     "small": 82047,
     "big": 17172,
@@ -35,7 +35,7 @@
   },
   "flow1_sync": {
     "folder": "12 Dec 2026",
-    "files": 15,
+    "files": 17,
     "missing": [
       "inv_01-12-2026.xlsx ／ Claw 副本",
       "inv_01-12-2026.xlsx ／ 工作區副本",
@@ -66,11 +66,15 @@
       "inv_14-12-2026.xlsx ／ Claw 副本",
       "inv_14-12-2026.xlsx ／ 工作區副本",
       "inv_15-12-2026.xlsx ／ Claw 副本",
-      "inv_15-12-2026.xlsx ／ 工作區副本"
+      "inv_15-12-2026.xlsx ／ 工作區副本",
+      "inv_16-12-2026.xlsx ／ Claw 副本",
+      "inv_16-12-2026.xlsx ／ 工作區副本",
+      "inv_17-12-2026.xlsx ／ Claw 副本",
+      "inv_17-12-2026.xlsx ／ 工作區副本"
     ],
     "mismatch": [],
     "ok": false,
-    "checked_at": "20:02"
+    "checked_at": "22:01"
   },
   "cdm_workflow": {
     "target_date": "2026-12-17",
@@ -136,12 +140,12 @@
         "artifact": "inv_{DD}-{MM}-{YYYY}.xlsx",
         "path": "OneDrive\\CDM\\CDM 發票對數\\CDM 發票\\{月文件夹}\\",
         "full": "C:\\CDM\\CDM 發票對數\\CDM 發票\\12 Dec 2026",
-        "status": "pending",
-        "detail": "本月 15 張（最新 inv_15-12-2026.xlsx）｜目標 2026-12-17：未出",
+        "status": "ok",
+        "detail": "本月 17 張（最新 inv_17-12-2026.xlsx）｜目標 2026-12-17：已出",
         "files": [
-          "inv_13-12-2026.xlsx",
-          "inv_14-12-2026.xlsx",
-          "inv_15-12-2026.xlsx"
+          "inv_15-12-2026.xlsx",
+          "inv_16-12-2026.xlsx",
+          "inv_17-12-2026.xlsx"
         ]
       },
       {
@@ -155,7 +159,7 @@
         "path": "WorkBuddy\\Claw\\cdm\\ + WorkBuddy\\{工作區}\\cdm\\",
         "full": "C:\\Users\\benso\\WorkBuddy\\Claw\\cdm ／ C:\\Users\\benso\\WorkBuddy\\2026-09-21-11-40-31\\cdm",
         "status": "pending",
-        "detail": "12 Dec 2026 / 15 檔 / 缺 30 / 唔一致 0（20:02 檢查）",
+        "detail": "12 Dec 2026 / 17 檔 / 缺 34 / 唔一致 0（22:01 檢查）",
         "files": []
       },
       {
@@ -210,9 +214,9 @@
       }
     ],
     "total": 8,
-    "done": 4,
-    "pending": 3,
-    "ok": 4
+    "done": 5,
+    "pending": 2,
+    "ok": 5
   },
   "cdm_archive": {
     "items": [
@@ -307,8 +311,8 @@
         "name": "inv_17-12-2026.xlsx",
         "where": "OneDrive\\CDM\\CDM 發票對數\\CDM 發票\\12 Dec 2026\\",
         "full": "C:\\CDM\\CDM 發票對數\\CDM 發票\\12 Dec 2026",
-        "status": "pending",
-        "note": "本月 15 張",
+        "status": "ok",
+        "note": "本月 17 張",
         "copies": [
           {
             "where": "WorkBuddy\\Claw\\cdm\\…\\12 Dec 2026\\",
@@ -328,7 +332,7 @@
         "name": "inv_*（同一批）+ 逐檔 md5",
         "where": "WorkBuddy\\Claw\\cdm\\CDM 發票對數\\CDM 發票\\12 Dec 2026\\",
         "full": "C:\\Users\\benso\\WorkBuddy\\Claw\\cdm",
-        "status": "pending",
+        "status": "ok",
         "note": "Flow1 出票後自動 sync_shadow() 回補",
         "copies": [],
         "script": ""
@@ -340,7 +344,7 @@
         "name": "inv_*（同一批）+ 逐檔 md5",
         "where": "WorkBuddy\\2026-09-21-11-40-31\\cdm\\CDM 發票對數\\CDM 發票\\12 Dec 2026\\",
         "full": "C:\\Users\\benso\\WorkBuddy\\2026-09-21-11-40-31\\cdm",
-        "status": "pending",
+        "status": "ok",
         "note": "唯一 writer = benso 部機",
         "copies": [],
         "script": ""
