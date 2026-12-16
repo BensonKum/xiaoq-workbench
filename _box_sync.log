@@ -553,3 +553,13 @@ and the repository exists.
 [2026-12-13 20:00:54] ✅ 已自動同步 發票對數 HANDOFF.md §12.5 倉存表（2026-12-15）
 [2026-12-13 20:01:09] 偵測到 1 個未 push 嘅 status.json commit，嘗試補 push...
 [2026-12-13 20:01:12] ✅ 已 push 去 main（GitHub Pages 自動重建，手機約 20s 後見到更新）
+[2026-12-16 10:15:37] ⚠️ 搵唔到源 xlsx：C:\Users\benso\WorkBuddy\2026-09-21-11-40-31\cdm\膠盒倉存(WB).xlsx
+[2026-12-16 20:14:37] ⚠️ 搵唔到 Python312：C:\Users\benso\AppData\Local\Programs\Python\Python312\python.exe
+[2026-12-16 20:14:44] 偵測到 xlsx 變動（991a52e868a0b90167bb151e24bae39a -> fe375bb2479e2806a9d15bb466373dee），跑 update_status.py ...
+[2026-12-16 20:14:45] ✅ update_status.py 完成
+[2026-12-16 20:14:45] ✅ 已 commit 新倉存數值
+[2026-12-16 20:14:45] ⚠️ 搵唔到 HandOff.md，跳過 patch：C:\Users\benso\WorkBuddy\2026-09-21-11-40-31\CDM 流程 HandOff.md
+[2026-12-16 20:14:46] ✅ 已自動同步 HandOff.md §7 倉存快照（2026-12-18）｜C:\CDM
+[2026-12-16 20:14:46] ⚠️ 搵唔到 發票對數 HANDOFF.md，跳過 patch：C:\Users\benso\WorkBuddy\Claw\cdm\CDM 發票對數\HANDOFF.md
+[2026-12-16 20:14:50] 偵測到 1 個未 push 嘅 status.json commit，嘗試補 push...
+[2026-12-16 20:14:54] ✅ 已 push 去 main（GitHub Pages 自動重建，手機約 20s 後見到更新）
