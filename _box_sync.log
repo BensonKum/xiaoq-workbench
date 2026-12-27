@@ -628,3 +628,19 @@ FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\benso\\WorkB
 [2026-12-26 20:02:24] ✅ 已自動同步 HandOff.md §7 倉存快照（2026-12-28）｜C:\Users\Benson\WorkBuddy\2026-09-21-11-40-31
 [2026-12-26 20:02:25] ✅ 已自動同步 HandOff.md §7 倉存快照（2026-12-28）｜C:\CDM
 [2026-12-26 20:02:25] ✅ 已自動同步 發票對數 HANDOFF.md §12.5 倉存表（2026-12-28）
+[2026-12-27 08:10:37] [wrapper] 目標分支 newmachine/observe-20261216：ahead 0，無需 push
+[2026-12-27 20:01:37] 偵測到 xlsx 變動（4bb4fe246ad63d48a43faa9417f13084 -> 91573dbfc8243bc246bc7e91539dae53），跑 update_status.py ...
+[2026-12-27 20:01:37] ❌ update_status.py 失敗（rc=1）：Traceback (most recent call last):
+  File "C:\Users\Benson\WorkBuddy\Claw\tools-hub\update_status.py", line 552, in <module>
+    main()
+  File "C:\Users\Benson\WorkBuddy\Claw\tools-hub\update_status.py", line 532, in main
+    with open(OUTPUT_FILE, 'w', encoding='utf-8') as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\benso\\WorkBuddy\\Claw\\tools-hub\\status.json'
+[2026-12-27 20:01:48] 偵測到 xlsx 變動（4bb4fe246ad63d48a43faa9417f13084 -> 91573dbfc8243bc246bc7e91539dae53），跑 update_status.py ...
+[2026-12-27 20:01:48] ✅ update_status.py 完成
+[2026-12-27 20:01:48] ✅ 已 commit 新倉存數值
+[2026-12-27 20:01:49] ✅ 已自動同步 HandOff.md §7 倉存快照（2026-12-29）｜C:\Users\Benson\WorkBuddy\2026-09-21-11-40-31
+[2026-12-27 20:01:49] ✅ 已自動同步 HandOff.md §7 倉存快照（2026-12-29）｜C:\CDM
+[2026-12-27 20:01:49] ✅ 已自動同步 發票對數 HANDOFF.md §12.5 倉存表（2026-12-29）
+[2026-12-27 20:01:55] ✅ 已 push 去 newmachine/observe-20261216
