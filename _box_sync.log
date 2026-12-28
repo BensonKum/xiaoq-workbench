@@ -644,3 +644,17 @@ FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\benso\\WorkB
 [2026-12-27 20:01:49] ✅ 已自動同步 HandOff.md §7 倉存快照（2026-12-29）｜C:\CDM
 [2026-12-27 20:01:49] ✅ 已自動同步 發票對數 HANDOFF.md §12.5 倉存表（2026-12-29）
 [2026-12-27 20:01:55] ✅ 已 push 去 newmachine/observe-20261216
+[2026-12-28 08:14:38] 觀察分支 newmachine/observe-20261216：ahead 0，無需 push
+[2026-12-28 20:01:55] xlsx md5: 91573dbfc8243bc246bc7e91539dae53 -> 7c98a7f59221edd51d95622d6c4cf750
+[2026-12-28 20:01:55] 偵測到 xlsx 變動，跑 update_status.py（記憶體修正大小寫）...
+[2026-12-28 20:01:55] ✅ update_status.py 完成
+[2026-12-28 20:01:56] inventory: {'small': 146190, 'big': 27687, 'date': '2026-12-29'} -> {'small': 144083, 'big': 27225, 'date': '2026-12-30'}
+[2026-12-28 20:01:56] ✅ commit: [newmachine/observe-20261216 53200f4] auto: sync box inventory @ 2026-12-28 20:01
+[2026-12-28 20:01:56] ⚠️ 搵唔到 HandOff.md，跳過 patch：C:\Users\benso\WorkBuddy\2026-09-21-11-40-31\CDM 流程 HandOff.md
+[2026-12-28 20:01:56] ✅ 已自動同步 HandOff.md §7 倉存快照（2026-12-30）｜C:\CDM
+[2026-12-28 20:01:56] ⚠️ 搵唔到 發票對數 HANDOFF.md，跳過 patch：C:\Users\benso\WorkBuddy\Claw\cdm\CDM 發票對數\HANDOFF.md
+[2026-12-28 20:01:59] fetch rc=0
+[2026-12-28 20:02:03] ✅ 已 push 去 newmachine/observe-20261216
+[2026-12-28 20:02:09] ⚠️ patch HandOff.md 失敗（唔影響 push）：[WinError 2] 系統找不到指定的檔案。
+[2026-12-28 20:02:09] ✅ 已自動同步 發票對數 HANDOFF.md §12.5 倉存表（2026-12-30）
+[2026-12-28 20:02:15] ✅ 已自動同步 HandOff.md §7 倉存快照（2026-12-30）｜C:\Users\Benson\WorkBuddy\2026-09-21-11-40-31
