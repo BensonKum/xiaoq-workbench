@@ -668,3 +668,46 @@ FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\benso\\WorkB
 [2026-12-29 20:01:27] ✅ 已自動同步 發票對數 HANDOFF.md §12.5 倉存表（2026-12-31）
 [2026-12-29 20:01:30] 偵測到 1 個未 push 嘅 status.json commit，嘗試補 push...
 [2026-12-29 20:01:34] ✅ 已 push 去 newmachine/observe-20261216（GitHub Pages 自動重建，手機約 20s 後見到更新）
+[2026-12-31 20:00:58] 偵測到 xlsx 變動（44bd56095b62081e877eb657509e0bc7 -> a493e9c575ec30e2d8625cd0e161a342），跑 update_status.py ...
+[2026-12-31 20:00:59] ❌ update_status.py 失敗（rc=1）：Traceback (most recent call last):
+  File "C:\Users\Benson\WorkBuddy\Claw\tools-hub\update_status.py", line 552, in <module>
+    main()
+  File "C:\Users\Benson\WorkBuddy\Claw\tools-hub\update_status.py", line 532, in main
+    with open(OUTPUT_FILE, 'w', encoding='utf-8') as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\benso\\WorkBuddy\\Claw\\tools-hub\\status.json'
+[2026-12-31 20:01:24] 偵測到 xlsx 變動（44bd56095b62081e877eb657509e0bc7 -> a493e9c575ec30e2d8625cd0e161a342），跑 update_status.py ...
+[2026-12-31 20:01:24] ❌ update_status.py 失敗（rc=1）：Traceback (most recent call last):
+  File "C:\Users\Benson\WorkBuddy\Claw\tools-hub\update_status.py", line 552, in <module>
+    main()
+  File "C:\Users\Benson\WorkBuddy\Claw\tools-hub\update_status.py", line 532, in main
+    with open(OUTPUT_FILE, 'w', encoding='utf-8') as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\benso\\WorkBuddy\\Claw\\tools-hub\\status.json'
+[2026-12-31 20:01:37] 偵測到 xlsx 變動（44bd56095b62081e877eb657509e0bc7 -> a493e9c575ec30e2d8625cd0e161a342），跑 update_status.py ...
+[2026-12-31 20:01:38] ❌ update_status.py 失敗（rc=1）：Traceback (most recent call last):
+  File "C:\Users\Benson\WorkBuddy\Claw\tools-hub\update_status.py", line 552, in <module>
+    main()
+  File "C:\Users\Benson\WorkBuddy\Claw\tools-hub\update_status.py", line 532, in main
+    with open(OUTPUT_FILE, 'w', encoding='utf-8') as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\benso\\WorkBuddy\\Claw\\tools-hub\\status.json'
+[2026-12-31 20:01:44] 偵測到 xlsx 變動（44bd56095b62081e877eb657509e0bc7 -> a493e9c575ec30e2d8625cd0e161a342），跑 update_status.py ...
+[2026-12-31 20:01:44] ❌ update_status.py 失敗（rc=1）：Traceback (most recent call last):
+  File "C:\Users\Benson\WorkBuddy\Claw\tools-hub\update_status.py", line 552, in <module>
+    main()
+  File "C:\Users\Benson\WorkBuddy\Claw\tools-hub\update_status.py", line 532, in main
+    with open(OUTPUT_FILE, 'w', encoding='utf-8') as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\benso\\WorkBuddy\\Claw\\tools-hub\\status.json'
+[2026-12-31 20:01:52] 偵測到 xlsx 變動（44bd56095b62081e877eb657509e0bc7 -> a493e9c575ec30e2d8625cd0e161a342），跑 update_status.py ...
+[2026-12-31 20:01:52] ❌ update_status.py 失敗（rc=1）：Traceback (most recent call last):
+  File "C:\Users\Benson\WorkBuddy\Claw\tools-hub\update_status.py", line 552, in <module>
+    main()
+  File "C:\Users\Benson\WorkBuddy\Claw\tools-hub\update_status.py", line 532, in main
+    with open(OUTPUT_FILE, 'w', encoding='utf-8') as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\benso\\WorkBuddy\\Claw\\tools-hub\\status.json'
+[2026-12-31 20:02:01] 偵測到 xlsx 變動（44bd56095b62081e877eb657509e0bc7 -> a493e9c575ec30e2d8625cd0e161a342），跑 update_status.py ...
+[2026-12-31 20:02:02] ✅ update_status.py 完成
+[2026-12-31 20:02:02] 倉存數值冇變（只係時間戳／其他欄變），跳過 commit。
